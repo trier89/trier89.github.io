@@ -1,13 +1,13 @@
 {
  "today": 0,
  "today_pv": 0,
- "total": 538,
- "total_visits": 1009,
+ "total": 539,
+ "total_visits": 1010,
  "yesterday": {
-  "users": 7,
-  "new": 7,
-  "pv": 8,
-  "sessions": 7
+  "users": 8,
+  "new": 8,
+  "pv": 9,
+  "sessions": 8
  },
  "top_views": [
   {
@@ -73,5 +73,5 @@
    "avg_sec": 3
   }
  ],
- "updated": "2026-11-30 00:19"
+ "updated": "2026-11-30 01:19"
 }
