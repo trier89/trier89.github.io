@@ -1,13 +1,13 @@
 {
  "today": 0,
  "today_pv": 0,
- "total": 549,
- "total_visits": 1019,
+ "total": 550,
+ "total_visits": 1020,
  "yesterday": {
-  "users": 10,
-  "new": 10,
-  "pv": 10,
-  "sessions": 10
+  "users": 11,
+  "new": 11,
+  "pv": 11,
+  "sessions": 11
  },
  "top_views": [
   {
@@ -24,9 +24,9 @@
   },
   {
    "title": "360 사진·영상 뷰어 — 인스타360 파일을 폰에서 360으로 보기",
-   "views": 5,
-   "eng": 13,
-   "avg_sec": 3
+   "views": 6,
+   "eng": 22,
+   "avg_sec": 4
   },
   {
    "title": "그리스 신화 인물 관계도·족보 — 신과 영웅 가계도 한눈에 | 다락방",
@@ -73,5 +73,5 @@
    "avg_sec": 31
   }
  ],
- "updated": "2026-12-01 00:22"
+ "updated": "2026-12-01 01:22"
 }
