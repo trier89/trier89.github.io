@@ -1,8 +1,8 @@
 {
- "today": 0,
- "today_pv": 0,
- "total": 581,
- "total_visits": 1059,
+ "today": 1,
+ "today_pv": 1,
+ "total": 582,
+ "total_visits": 1060,
  "yesterday": {
   "users": 10,
   "new": 9,
@@ -73,5 +73,5 @@
    "avg_sec": 8
   }
  ],
- "updated": "2026-12-04 05:32"
+ "updated": "2026-12-04 06:32"
 }
