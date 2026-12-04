@@ -1,19 +1,19 @@
 {
  "today": 0,
  "today_pv": 0,
- "total": 596,
- "total_visits": 1076,
+ "total": 597,
+ "total_visits": 1077,
  "yesterday": {
-  "users": 16,
-  "new": 15,
-  "pv": 20,
-  "sessions": 17
+  "users": 17,
+  "new": 16,
+  "pv": 21,
+  "sessions": 18
  },
  "top_views": [
   {
    "title": "계획대로 느긋하게 — 생활 계산기 · 심리테스트 · 미니게임",
-   "views": 38,
-   "eng": 352,
+   "views": 39,
+   "eng": 367,
    "avg_sec": 9
   },
   {
@@ -73,5 +73,5 @@
    "avg_sec": 25
   }
  ],
- "updated": "2026-12-05 04:34"
+ "updated": "2026-12-05 05:34"
 }
