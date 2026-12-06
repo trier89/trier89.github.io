@@ -1,13 +1,13 @@
 {
  "today": 0,
  "today_pv": 0,
- "total": 604,
- "total_visits": 1086,
+ "total": 605,
+ "total_visits": 1087,
  "yesterday": {
-  "users": 4,
-  "new": 4,
-  "pv": 4,
-  "sessions": 4
+  "users": 5,
+  "new": 5,
+  "pv": 5,
+  "sessions": 5
  },
  "top_views": [
   {
@@ -23,16 +23,16 @@
    "avg_sec": 28
   },
   {
+   "title": "360 사진·영상 뷰어 — 인스타360 파일을 폰에서 360으로 보기",
+   "views": 6,
+   "eng": 30,
+   "avg_sec": 5
+  },
+  {
    "title": "가이드",
    "views": 6,
    "eng": 28,
    "avg_sec": 5
-  },
-  {
-   "title": "360 사진·영상 뷰어 — 인스타360 파일을 폰에서 360으로 보기",
-   "views": 5,
-   "eng": 30,
-   "avg_sec": 6
   },
   {
    "title": "연봉계산기 — 실수령액·4대보험 (연봉 역산 지원)",
@@ -73,5 +73,5 @@
    "avg_sec": 8
   }
  ],
- "updated": "2026-12-07 02:12"
+ "updated": "2026-12-07 03:12"
 }
