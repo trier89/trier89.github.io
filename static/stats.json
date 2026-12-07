@@ -1,19 +1,19 @@
 {
- "today": 5,
- "today_pv": 6,
+ "today": 0,
+ "today_pv": 0,
  "total": 610,
  "total_visits": 1093,
  "yesterday": {
   "users": 5,
   "new": 5,
-  "pv": 5,
+  "pv": 6,
   "sessions": 5
  },
  "top_views": [
   {
    "title": "계획대로 느긋하게 — 생활 계산기 · 심리테스트 · 미니게임",
-   "views": 36,
-   "eng": 329,
+   "views": 37,
+   "eng": 332,
    "avg_sec": 9
   },
   {
@@ -23,31 +23,25 @@
    "avg_sec": 28
   },
   {
-   "title": "360 사진·영상 뷰어 — 인스타360 파일을 폰에서 360으로 보기",
-   "views": 6,
-   "eng": 30,
-   "avg_sec": 5
-  },
-  {
    "title": "가이드",
    "views": 6,
    "eng": 28,
    "avg_sec": 5
   },
   {
-   "title": "연봉계산기 — 실수령액·4대보험 (연봉 역산 지원)",
-   "views": 5,
-   "eng": 38,
-   "avg_sec": 8
+   "title": "고양이 Catcha!",
+   "views": 4,
+   "eng": 3,
+   "avg_sec": 1
+  },
+  {
+   "title": "다락방 컴퍼니 — AI 직원들이 일하는 가상 회사 | 다락방",
+   "views": 4,
+   "eng": 22,
+   "avg_sec": 6
   }
  ],
  "top_dwell": [
-  {
-   "title": "인지능력 프로필 테스트 — 언어이해·지각추론·작업기억·처리속도 4지표 (무료)",
-   "views": 4,
-   "eng": 548,
-   "avg_sec": 137
-  },
   {
    "title": "2027 공휴일 달력 · 연차 황금연휴 추천 — 최소 연차로 최장 연휴",
    "views": 3,
@@ -61,17 +55,23 @@
    "avg_sec": 28
   },
   {
+   "title": "연봉계산기 — 실수령액·4대보험 (연봉 역산 지원)",
+   "views": 4,
+   "eng": 38,
+   "avg_sec": 10
+  },
+  {
    "title": "계획대로 느긋하게 — 생활 계산기 · 심리테스트 · 미니게임",
-   "views": 36,
-   "eng": 329,
+   "views": 37,
+   "eng": 332,
    "avg_sec": 9
   },
   {
-   "title": "연봉계산기 — 실수령액·4대보험 (연봉 역산 지원)",
-   "views": 5,
-   "eng": 38,
-   "avg_sec": 8
+   "title": "다락방 컴퍼니 — AI 직원들이 일하는 가상 회사 | 다락방",
+   "views": 4,
+   "eng": 22,
+   "avg_sec": 6
   }
  ],
- "updated": "2026-12-07 23:14"
+ "updated": "2026-12-08 00:14"
 }
