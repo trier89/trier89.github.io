@@ -1,26 +1,26 @@
 {
  "today": 0,
  "today_pv": 0,
- "total": 631,
- "total_visits": 1116,
+ "total": 633,
+ "total_visits": 1118,
  "yesterday": {
-  "users": 5,
-  "new": 5,
-  "pv": 6,
-  "sessions": 5
+  "users": 7,
+  "new": 7,
+  "pv": 10,
+  "sessions": 7
  },
  "top_views": [
   {
    "title": "계획대로 느긋하게 — 생활 계산기 · 심리테스트 · 미니게임",
-   "views": 28,
-   "eng": 235,
+   "views": 29,
+   "eng": 243,
    "avg_sec": 8
   },
   {
    "title": "그리스 신화 인물 관계도·족보 — 신과 영웅 가계도 한눈에 | 다락방",
-   "views": 6,
-   "eng": 545,
-   "avg_sec": 91
+   "views": 9,
+   "eng": 692,
+   "avg_sec": 77
   },
   {
    "title": "360 사진·영상 뷰어 — 인스타360 파일을 폰에서 360으로 보기",
@@ -56,9 +56,9 @@
   },
   {
    "title": "그리스 신화 인물 관계도·족보 — 신과 영웅 가계도 한눈에 | 다락방",
-   "views": 6,
-   "eng": 545,
-   "avg_sec": 91
+   "views": 9,
+   "eng": 692,
+   "avg_sec": 77
   },
   {
    "title": "나는 무슨 동물? — 성향으로 알아보는 내 동물 유형",
@@ -73,5 +73,5 @@
    "avg_sec": 13
   }
  ],
- "updated": "2026-12-11 03:23"
+ "updated": "2026-12-11 04:23"
 }
