@@ -1,13 +1,13 @@
 {
  "today": 0,
  "today_pv": 0,
- "total": 633,
- "total_visits": 1118,
+ "total": 634,
+ "total_visits": 1119,
  "yesterday": {
-  "users": 7,
-  "new": 7,
-  "pv": 10,
-  "sessions": 7
+  "users": 8,
+  "new": 8,
+  "pv": 11,
+  "sessions": 8
  },
  "top_views": [
   {
@@ -24,9 +24,9 @@
   },
   {
    "title": "360 사진·영상 뷰어 — 인스타360 파일을 폰에서 360으로 보기",
-   "views": 5,
+   "views": 6,
    "eng": 66,
-   "avg_sec": 13
+   "avg_sec": 11
   },
   {
    "title": "고양이 Catcha!",
@@ -68,10 +68,10 @@
   },
   {
    "title": "360 사진·영상 뷰어 — 인스타360 파일을 폰에서 360으로 보기",
-   "views": 5,
+   "views": 6,
    "eng": 66,
-   "avg_sec": 13
+   "avg_sec": 11
   }
  ],
- "updated": "2026-12-11 04:23"
+ "updated": "2026-12-11 05:24"
 }
