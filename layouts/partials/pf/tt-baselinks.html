@@ -1,0 +1,3 @@
+{{- /* 기질 16유형: 3자리 기본 기질 → "이름 (끝장형 · 전환형)" 링크. 인자 dict D(data) b(3자리) */ -}}
+{{- $D := .D -}}{{- $k1 := printf "%s1" .b -}}{{- $k0 := printf "%s0" .b -}}
+{{- (index $D.types $k1).name }} <span>(<a href="/types/{{ (index $D.types $k1).slug }}/">끝장형</a> · <a href="/types/{{ (index $D.types $k0).slug }}/">전환형</a>)</span>

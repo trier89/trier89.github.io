@@ -230,7 +230,7 @@ function renderResult(k4,P,shared,scode){
        +'<button id="tc-img" style="flex:1;min-width:140px;padding:13px;border:2px solid #059669;border-radius:10px;background:#fff;color:#047857;font-weight:700;font-size:15px;cursor:pointer;">결과 이미지 저장</button>'
        +'<button onclick="location.href=location.pathname" style="flex-basis:100%;padding:11px;border:0;border-radius:10px;background:#f3f4f6;color:#374151;font-size:14px;cursor:pointer;">다시 하기</button>')
    +'</div>'
-   +'<div style="margin-top:16px;padding:14px;border-radius:10px;background:#eff6ff;font-size:14.5px;">📖 <a href="/guide/temperament-types/">기질 4가지·16유형 해설 읽기</a> · <a href="/guide/mbti-vs-temperament/">MBTI와 뭐가 다를까?</a><br>🧠 다른 테스트 → <a href="/tests/personality-test/">성격유형(MBTI식)</a> · <a href="/tests/eq-test/">공감능력(EQ)</a></div>'
+   +'<div style="margin-top:16px;padding:14px;border-radius:10px;background:#eff6ff;font-size:14.5px;"><a href="/types/temperament-'+k4+'/">이 유형 자세히 보기</a> · <a href="/types/">16유형 전체</a><br>📖 <a href="/guide/temperament-types/">기질 4가지·16유형 해설 읽기</a> · <a href="/guide/mbti-vs-temperament/">MBTI와 뭐가 다를까?</a><br>🧠 다른 테스트 → <a href="/tests/personality-test/">성격유형(MBTI식)</a> · <a href="/tests/eq-test/">공감능력(EQ)</a></div>'
    +'<p style="margin-top:14px;font-size:12.5px;color:#6b7280;line-height:1.6;">※ 재미로 보는 자체 제작 테스트예요. 정식 기질·성격 검사(TCI 등)나 심리 진단이 아닙니다. 마음이 힘들 땐 전문가와 상담하세요.</p>';
   $('tc-result').style.display='block';
   if(shared){

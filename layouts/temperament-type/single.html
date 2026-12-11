@@ -1,0 +1,107 @@
+{{/* 기질 16유형 개별 페이지 — 2026-12-11. 본문은 data/temperament_types.json(테스트 JS의 TYPES·SUB·LIFE 원문)에서 그림.
+     front matter 의 code(4자리: 자극추구·위험회피·사회적 민감성·인내력 높음1/낮음0)로 찾는다. */}}
+{{- $D := site.Data.temperament_types -}}
+{{- $T := index $D.types .Params.code -}}
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+{{ partial "head/head.html" . }}
+{{ partial "pf/shell-head.html" . }}
+{{ partial "pf/tt-style.html" . }}
+</head>
+<body>
+<div class="pf-wrap">
+{{ partial "pf/nav.html" . }}
+<main class="pf-main">
+<article class="tt">
+  <div class="tt-crumb"><a href="/tests/">심리테스트</a> · <a href="/types/">기질 16유형</a></div>
+  <h1>{{ $T.full }}</h1>
+  {{ partial "pf/adfit-top.html" . }}
+
+  <p class="tt-lead">{{ $T.d }}</p>
+  <p class="tt-sub"><b>{{ $T.sub }}</b> — {{ $T.sub_d }}</p>
+
+  <div class="tt-axes">
+    {{ range $T.axes }}<div><b{{ if eq .level "높음" }} class="hi"{{ end }}>{{ .level }}</b>{{ .name }}</div>{{ end }}
+  </div>
+  <p class="tt-fine">자극추구·위험회피·사회적 민감성의 높낮이로 8가지 기본 유형을 나누고, 인내력이 높으면 끝장형, 낮으면 전환형으로 나눕니다.</p>
+
+  <section class="tt-sec">
+    <div class="tt-label">강점과 주의할 점</div>
+    <div class="tt-three">
+      <div><h3>강점</h3><ul>{{ range $T.g }}<li>{{ . }}</li>{{ end }}</ul></div>
+      <div><h3>주의할 점</h3><ul>{{ range $T.b }}<li>{{ . }}</li>{{ end }}</ul></div>
+      <div><h3>조언</h3><ul>{{ range $T.c }}<li>{{ . }}</li>{{ end }}</ul></div>
+    </div>
+  </section>
+
+  <section class="tt-sec">
+    <div class="tt-label">실생활에서는</div>
+    <dl>
+      <dt>스트레스 받으면</dt><dd>{{ $T.r.s }}</dd>
+      <dt>연애할 때</dt><dd>{{ $T.r.l }}</dd>
+      <dt>회사에서</dt><dd>{{ $T.r.w }}</dd>
+      <dt>공부·일하는 법</dt><dd>{{ $T.r.st }}</dd>
+      <dt>선호하는 스타일</dt><dd>{{ $T.like }}</dd>
+    </dl>
+  </section>
+
+
+  <section class="tt-sec">
+    <div class="tt-label">기질 궁합</div>
+    <div class="tt-pair">
+      <div class="k good">잘 맞는 유형</div>
+      <div class="nm">{{ partial "pf/tt-baselinks.html" (dict "D" $D "b" $T.good.base) }}</div>
+      <p>{{ $T.good.why }}</p>
+      <p>{{ $D.rel_text.good }}</p>
+    </div>
+    {{ range $T.good.more }}
+    <div class="tt-pair">
+      <div class="k good">잘 맞는 유형</div>
+      <div class="nm">{{ partial "pf/tt-baselinks.html" (dict "D" $D "b" .) }}</div>
+      <p>{{ (index $D.types (printf "%s1" .)).name }} 결과에서 {{ $T.name }}를 잘 맞는 기질로 꼽습니다. {{ $D.rel_text.good }}</p>
+    </div>
+    {{ end }}
+    <div class="tt-pair">
+      <div class="k clash">부딪히기 쉬운 유형</div>
+      <div class="nm">{{ partial "pf/tt-baselinks.html" (dict "D" $D "b" $T.clash.base) }}</div>
+      <p>{{ $T.clash.why }}</p>
+      <p>{{ $D.rel_text.clash }}</p>
+    </div>
+    {{ range $T.clash.more }}
+    <div class="tt-pair">
+      <div class="k clash">부딪히기 쉬운 유형</div>
+      <div class="nm">{{ partial "pf/tt-baselinks.html" (dict "D" $D "b" .) }}</div>
+      <p>{{ (index $D.types (printf "%s1" .)).name }} 결과에서 {{ $T.name }}를 부딪히기 쉬운 기질로 꼽습니다. {{ $D.rel_text.clash }}</p>
+    </div>
+    {{ end }}
+    {{- $twin := index $D.types (printf "%s%s" $T.base (cond (eq (substr $T.code 3 1) "1") "0" "1")) }}
+    <div class="tt-pair">
+      <div class="k">같은 기질, 인내력만 다른 유형</div>
+      <div class="nm"><a href="/types/{{ $twin.slug }}/">{{ $twin.full }}</a></div>
+      <p>{{ $D.rel_text.same }}</p>
+    </div>
+    <p class="tt-fine">궁합은 기질 3축(자극추구·위험회피·사회적 민감성)으로만 봅니다. 재미로 봐 주세요. 다른 점을 알면 어떤 조합이든 잘 지낼 수 있습니다.</p>
+  </section>
+
+  <section class="tt-sec">
+    <a class="tt-btn" href="/tests/temperament-character/">내 유형 확인하기: 28문항 테스트</a>
+    <p class="tt-more">28문항 · 회원가입 없음 · <a href="/guide/temperament-types/">기질 4가지 해설 읽기</a></p>
+  </section>
+
+  <section class="tt-sec">
+    <div class="tt-label">다른 15가지 유형</div>
+    <div class="tt-grid">
+      {{ range $D.order }}{{ if ne . $T.code }}{{ $o := index $D.types . }}<a href="/types/{{ $o.slug }}/">{{ $o.name }}<span>{{ $o.sub }}</span></a>{{ end }}{{ end }}
+    </div>
+    <p class="tt-more"><a href="/types/">16유형 한눈에 보기</a></p>
+  </section>
+
+  <p class="tt-fine" style="margin-top:28px;">재미로 보는 자체 제작 테스트입니다. 정식 기질·성격 검사(TCI 등)나 심리 진단이 아닙니다. 마음이 힘들 땐 전문가와 상담하세요.</p>
+</article>
+{{ partial "pf/adfit-pc.html" . }}
+</main>
+{{ partial "pf/foot.html" . }}
+</div>
+</body>
+</html>

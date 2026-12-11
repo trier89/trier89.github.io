@@ -1,0 +1,44 @@
+{{/* 기질 16유형 목록(/types/) — 2026-12-11. 자료는 data/temperament_types.json */}}
+{{- $D := site.Data.temperament_types -}}
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+{{ partial "head/head.html" . }}
+{{ partial "pf/shell-head.html" . }}
+{{ partial "pf/tt-style.html" . }}
+</head>
+<body>
+<div class="pf-wrap">
+{{ partial "pf/nav.html" . }}
+<main class="pf-main">
+<article class="tt">
+  <div class="tt-crumb"><a href="/tests/">심리테스트</a> · <a href="/tests/temperament-character/">기질·성격 유형 테스트</a></div>
+  <h1>기질 16유형 한눈에</h1>
+  {{ partial "pf/adfit-top.html" . }}
+  <p class="tt-lead">기질 3축(자극추구·위험회피·사회적 민감성)으로 8가지 기본 유형을 나누고, 인내력이 높으면 끝장형, 낮으면 전환형으로 나눠 16가지 유형이 나옵니다. 유형 이름을 누르면 강점·약점·연애·직장·궁합을 볼 수 있습니다.</p>
+
+  <section class="tt-sec" style="border-top:0;padding-top:0;margin-top:20px;">
+    <a class="tt-btn" href="/tests/temperament-character/">내 유형 확인하기: 28문항 테스트</a>
+  </section>
+
+  <section class="tt-sec">
+  {{ range $i, $k := $D.order }}{{ if eq (substr $k 3 1) "1" }}
+    {{ $T := index $D.types $k }}{{ $T0 := index $D.types (printf "%s0" $T.base) }}
+    <div class="tt-base"{{ if eq $i 0 }} style="border-top:0;padding-top:0;"{{ end }}>
+      <h2>{{ $T.name }}</h2>
+      <div class="ax">{{ range $j, $a := first 3 $T.axes }}{{ if $j }} · {{ end }}{{ $a.name }} {{ $a.level }}{{ end }}</div>
+      <p>{{ $T.d }}</p>
+      <a class="sub" href="/types/{{ $T.slug }}/"><b>{{ $T.full }}</b><span>{{ $T.sub_d }}</span></a>
+      <a class="sub" href="/types/{{ $T0.slug }}/"><b>{{ $T0.full }}</b><span>{{ $T0.sub_d }}</span></a>
+    </div>
+  {{ end }}{{ end }}
+  </section>
+
+  <p class="tt-fine" style="margin-top:28px;">재미로 보는 자체 제작 테스트입니다. 정식 기질·성격 검사(TCI 등)나 심리 진단이 아닙니다. 마음이 힘들 땐 전문가와 상담하세요. 기질 4가지가 각각 무엇인지는 <a href="/guide/temperament-types/">기질 해설</a>에 정리했습니다.</p>
+</article>
+{{ partial "pf/adfit-pc.html" . }}
+</main>
+{{ partial "pf/foot.html" . }}
+</div>
+</body>
+</html>
