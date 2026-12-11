@@ -14,6 +14,14 @@
 html,body{margin:0;height:100%;background:#0b0c0e;color:var(--ink);font-family:-apple-system,"Apple SD Gothic Neo",Pretendard,sans-serif;overflow:hidden;overscroll-behavior:none}
 #gl{position:fixed;inset:0;width:100%;height:100%;touch-action:none;display:block;cursor:grab}
 #gl:active{cursor:grabbing}
+#adbar{display:none}
+@media (min-height:481px){
+body.hasad{--adh:calc(100px + env(safe-area-inset-top))}
+body.hasad #adbar{display:flex;position:fixed;top:0;left:0;right:0;height:var(--adh);padding-top:env(safe-area-inset-top);align-items:center;justify-content:center;background:#0b0c0e;border-bottom:1px solid #222;z-index:6}
+body.hasad #gl{top:var(--adh);bottom:0;height:calc(100% - var(--adh))}
+body.hasad #top{top:var(--adh);padding-top:10px}
+body.hasad #intro{top:var(--adh)}
+}
 .bar{position:fixed;left:0;right:0;display:flex;gap:8px;align-items:center;padding:10px 12px;z-index:5;pointer-events:none}
 .bar>*{pointer-events:auto}
 #top{top:0;padding-top:max(10px,env(safe-area-inset-top))}
@@ -58,6 +66,12 @@ var PF_FRAMED=(window.self!==window.top);gtag('config','G-E8ECH6NV3Y',PF_FRAMED?
 function pfEv(n,p){try{gtag('event',n,p||{});}catch(e){}}</script>
 </head>
 <body class="intro">
+<script>if(!PF_FRAMED)document.body.classList.add('hasad');</script>
+<!-- 전체 화면 뷰어의 광고 띠: 화면 위쪽에 따로 떼어 둔 자리(뷰어 화면을 덮지 않음). 설명 페이지 안에 끼워졌을 때는 숨김 -->
+<div id="adbar">
+  <ins class="kakao_ad_area" style="display:none;" data-ad-unit="DAN-Iix8EuqtooyXPHVn" data-ad-width="320" data-ad-height="100"></ins>
+  <script type="text/javascript" src="//t1.kakaocdn.net/kas/static/ba.min.js" async></script>
+</div>
 <canvas id="gl"></canvas>
 
 <div id="intro">
@@ -66,10 +80,6 @@ function pfEv(n,p){try{gtag('event',n,p||{});}catch(e){}}</script>
     <p>인스타360 등으로 찍고 앨범에 저장한<br>360 사진·영상을 둘러보세요.</p>
     <button class="big" id="pickBig">앨범에서 360 사진·영상 열기</button>
     <button class="ghost" id="demo">예시 화면으로 먼저 써보기</button>
-    <div style="margin:18px auto 0;text-align:center;min-height:100px;">
-      <ins class="kakao_ad_area" style="display:none;" data-ad-unit="DAN-Iix8EuqtooyXPHVn" data-ad-width="320" data-ad-height="100"></ins>
-      <script type="text/javascript" src="//t1.kakaocdn.net/kas/static/ba.min.js" async></script>
-    </div>
     <div class="tips">
       <b>쓰는 법</b><br>
       · 손가락으로 끌면 둘러보기, 두 손가락으로 확대·축소<br>
@@ -344,7 +354,7 @@ function demo(){
 // 입력
 $('pickBig').onclick=$('pick').onclick=function(){$('file').value='';$('file').click()};
 $('file').onchange=function(e){var f=e.target.files[0];if(f)pfEv('viewer360_open_file',{file_kind:(f.type||'').split('/')[0]||'unknown',framed:PF_FRAMED?'1':'0'});openFile(f)};
-if(PF_FRAMED){var _ad=document.querySelector('#intro .kakao_ad_area');if(_ad&&_ad.parentNode)_ad.parentNode.style.display='none';}
+
 $('demo').onclick=function(){pfEv('viewer360_demo');demo()};
 $('hideUi').onclick=function(){$('ui').classList.add('hidden');toast('화면을 두 번 톡톡 치면 버튼이 다시 나와요')};
 var lastTap=0;
