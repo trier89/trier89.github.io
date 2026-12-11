@@ -1,0 +1,16 @@
+{
+  "name": "공학용 계산기",
+  "short_name": "공학계산기",
+  "description": "수식 계산, 함수 그래프, 3D 곡면, 저장 목록",
+  "start_url": "/apps/calc/?src=home",
+  "scope": "/apps/calc/",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#262624",
+  "theme_color": "#262624",
+  "lang": "ko",
+  "icons": [
+    {"src": "/apps/calc/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
+    {"src": "/apps/calc/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"}
+  ]
+}

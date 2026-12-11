@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+{{ partial "head/head.html" . }}
+{{ partial "pf/shell-head.html" . }}
+<style>
+/* 앱 전체 화면형 도구(2026-12-11 사장님 "게시물 같은 느낌 말고 전체 페이지로, 광고만") — 위: 얇은 띠 + 광고, 가운데: 앱, 아래(스크롤): 쓰는 법 */
+html,body{height:100%}
+.af-bar{display:flex;align-items:center;justify-content:space-between;gap:10px;height:42px;padding:0 14px;border-bottom:1px solid var(--line);font-size:13.5px}
+.af-bar a{color:var(--dim);text-decoration:none}
+.af-bar a:hover{color:var(--coral)}
+.af-bar .b{color:var(--coral);font-weight:800}
+.af-bar .n{color:var(--txt);font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.af-bar nav{display:flex;gap:14px;white-space:nowrap}
+.af-ad{height:108px;display:flex;align-items:center;justify-content:center;border-bottom:1px solid var(--line)}
+.af-ad .pf-ad-top{margin:0 !important}
+.af-app{display:block;width:100%;border:0;height:calc(100vh - 151px);height:calc(100dvh - 151px);min-height:460px;background:var(--bg)}
+@media(max-width:520px){.af-bar nav a.opt{display:none}}
+.af-more{max-width:820px;margin:0 auto;padding:10px 16px 50px}
+.af-more>.h{color:var(--dim);font-size:13px;border-top:1px solid var(--line);padding-top:14px;margin-top:8px}
+</style>
+</head>
+<body>
+<div class="af-bar">
+  <div style="display:flex;gap:12px;min-width:0"><a class="b" href="/">계획대로 느긋하게</a><span class="n">{{ .Params.appname | default .Title }}</span></div>
+  <nav><a href="{{ .Params.app }}">전체 화면</a><a href="/tools/">도구</a><a class="opt" href="#more">쓰는 법</a></nav>
+</div>
+<div class="af-ad">{{ partial "pf/adfit-top.html" . }}</div>
+<iframe class="af-app" src="{{ .Params.app }}" title="{{ .Params.appname | default .Title }}" allow="gyroscope; accelerometer; fullscreen" allowfullscreen></iframe>
+<div class="af-more" id="more">
+  <main class="pf-main">
+    <article>
+      <h1 style="font-size:19px">{{ .Title }}</h1>
+      {{ .Content }}
+    </article>
+    {{ partial "pf/adfit-pc.html" . }}
+  </main>
+  {{ partial "pf/foot.html" . }}
+</div>
+</body>
+</html>

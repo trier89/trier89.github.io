@@ -7,6 +7,10 @@ categories: ["도구"]
 tags: ["공학용 계산기", "공학용 계산기 온라인", "3D 그래프", "함수 그래프 그리기", "그래프 계산기", "삼각함수 계산기", "로그 계산기", "조합 계산기"]
 toc: false
 readingTime: false
+type: "appfull"
+app: "/apps/calc/"
+appname: "공학용 계산기"
+comments: false
 faq:
   - q: "공학용 계산기에서 각도는 도(DEG)인가요, 라디안(RAD)인가요?"
     a: "계산 화면의 DEG/RAD 버튼으로 바꿉니다. 처음에는 DEG 여서 sin(30) 이 0.5 로 나옵니다. 2D·3D 그래프는 늘 라디안으로 그립니다."
@@ -19,11 +23,6 @@ faq:
 ---
 
 수식을 그대로 입력하는 공학용 계산기입니다. 함수 그래프와 3D 곡면을 그리고, 자주 쓰는 값·식·그래프는 저장 목록에 담아 둡니다.
-
-<div style="margin:18px 0 8px;border:1px solid #3e3e3a;overflow:hidden;">
-  <iframe src="/apps/calc/" title="공학용 계산기" style="width:100%;height:80vh;min-height:560px;border:0;display:block;" loading="lazy"></iframe>
-</div>
-<p style="text-align:center;font-size:13px;color:#999;">위 창에서 바로 계산할 수 있습니다. 넓은 화면으로 쓰려면 <a href="/apps/calc/">전체 화면으로 열기</a></p>
 
 ## 쓰는 법
 

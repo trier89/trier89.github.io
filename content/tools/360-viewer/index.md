@@ -7,18 +7,17 @@ categories: ["도구"]
 tags: ["360 뷰어", "360 사진 보기", "360 영상 보기", "인스타360", "insta360 x3", "파노라마 뷰어", "작은 행성"]
 toc: false
 readingTime: false
+type: "appfull"
+app: "/apps/360/"
+appname: "360 사진·영상 뷰어"
+comments: false
 ---
 
 360 카메라로 찍은 사진·영상을 폰 앨범에 저장했는데, 앨범에서는 길쭉한 평면 사진으로만 보이죠? 이 뷰어로 열면 **손가락으로 끌거나 폰을 돌려서 360도로 둘러볼 수 있어요.** 파일은 어디에도 올라가지 않고 폰 안에서만 열려요.
 
-<div style="max-width:720px;margin:18px auto 8px;border-radius:10px;overflow:hidden;border:1px solid #3e3e3a;">
-  <iframe src="/apps/360/" title="360 뷰어" style="width:100%;height:72vh;min-height:420px;border:0;display:block;" allow="gyroscope; accelerometer; fullscreen" allowfullscreen></iframe>
-</div>
-<p style="text-align:center;font-size:13px;color:#999;">위 창에서 바로 파일을 열 수 있습니다. 화면을 가득 채워 보려면 <a href="/apps/360/">전체 화면으로 열기</a></p>
-
 ## 이렇게 써요
 
-1. 위 창의 **"앨범에서 360 사진·영상 열기"**를 눌러 파일을 골라요.
+1. 위 화면의 **"앨범에서 360 사진·영상 열기"**를 눌러 파일을 골라요.
 2. 손가락으로 끌면 둘러보기, 두 손가락으로 벌리거나 오므리면 확대·축소예요.
 3. **📱 자이로**를 켜면 폰을 돌리는 방향으로 화면이 따라와요. 아이폰은 처음 한 번 "동작 및 방향" 접근을 허용해야 해요.
 4. **🪐 작은 행성**을 누르면 동그란 행성처럼 보이는 사진이 돼요. **💾 저장**으로 지금 보이는 장면을 사진으로 남길 수 있어요.
