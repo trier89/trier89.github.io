@@ -11,19 +11,14 @@ readingTime: false
 
 360 카메라로 찍은 사진·영상을 폰 앨범에 저장했는데, 앨범에서는 길쭉한 평면 사진으로만 보이죠? 이 뷰어로 열면 **손가락으로 끌거나 폰을 돌려서 360도로 둘러볼 수 있어요.** 파일은 어디에도 올라가지 않고 폰 안에서만 열려요.
 
-<div style="text-align:center;margin:22px 0;">
-  <a href="/apps/360/" style="display:inline-block;padding:16px 28px;border-radius:14px;background:#ff8a3d;color:#1a0f06;font-weight:800;font-size:17px;text-decoration:none;">🌐 360 뷰어 열기</a>
-  <div style="font-size:13px;color:#888;margin-top:8px;">전체 화면으로 열려요 · 앱 설치 필요 없음</div>
+<div style="max-width:720px;margin:18px auto 8px;border-radius:10px;overflow:hidden;border:1px solid #3e3e3a;">
+  <iframe src="/apps/360/" title="360 뷰어" style="width:100%;height:72vh;min-height:420px;border:0;display:block;" allow="gyroscope; accelerometer; fullscreen" allowfullscreen></iframe>
 </div>
-
-<div style="max-width:560px;margin:0 auto 10px;border-radius:14px;overflow:hidden;border:1px solid #e5e7eb;">
-  <iframe src="/apps/360/?demo" title="360 뷰어 미리보기" style="width:100%;height:360px;border:0;display:block;" allow="gyroscope; accelerometer; fullscreen" loading="lazy"></iframe>
-</div>
-<p style="text-align:center;font-size:12.5px;color:#999;">↑ 예시 화면이에요. 끌어서 둘러보세요.</p>
+<p style="text-align:center;font-size:13px;color:#999;">위 창에서 바로 파일을 열 수 있습니다. 화면을 가득 채워 보려면 <a href="/apps/360/">전체 화면으로 열기</a></p>
 
 ## 이렇게 써요
 
-1. **360 뷰어 열기**를 누르고 "앨범에서 360 사진·영상 열기"로 파일을 골라요.
+1. 위 창의 **"앨범에서 360 사진·영상 열기"**를 눌러 파일을 골라요.
 2. 손가락으로 끌면 둘러보기, 두 손가락으로 벌리거나 오므리면 확대·축소예요.
 3. **📱 자이로**를 켜면 폰을 돌리는 방향으로 화면이 따라와요. 아이폰은 처음 한 번 "동작 및 방향" 접근을 허용해야 해요.
 4. **🪐 작은 행성**을 누르면 동그란 행성처럼 보이는 사진이 돼요. **💾 저장**으로 지금 보이는 장면을 사진으로 남길 수 있어요.
