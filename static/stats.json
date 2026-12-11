@@ -1,77 +1,77 @@
 {
- "today": 6,
- "today_pv": 17,
+ "today": 0,
+ "today_pv": 0,
  "total": 638,
- "total_visits": 1129,
+ "total_visits": 1130,
  "yesterday": {
-  "users": 8,
-  "new": 8,
-  "pv": 11,
-  "sessions": 8
+  "users": 7,
+  "new": 4,
+  "pv": 20,
+  "sessions": 11
  },
  "top_views": [
   {
    "title": "계획대로 느긋하게 — 생활 계산기 · 심리테스트 · 미니게임",
-   "views": 29,
-   "eng": 243,
+   "views": 22,
+   "eng": 169,
    "avg_sec": 8
   },
   {
    "title": "그리스 신화 인물 관계도·족보 — 신과 영웅 가계도 한눈에 | 다락방",
-   "views": 9,
-   "eng": 692,
-   "avg_sec": 77
+   "views": 8,
+   "eng": 579,
+   "avg_sec": 72
   },
   {
    "title": "360 사진·영상 뷰어 — 인스타360 파일을 폰에서 360으로 보기",
-   "views": 6,
-   "eng": 66,
-   "avg_sec": 11
+   "views": 7,
+   "eng": 137,
+   "avg_sec": 20
   },
   {
-   "title": "고양이 Catcha!",
+   "title": "360 뷰어",
    "views": 4,
-   "eng": 3,
-   "avg_sec": 1
+   "eng": 124,
+   "avg_sec": 31
   },
   {
-   "title": "2027 공휴일 달력 · 연차 황금연휴 추천 — 최소 연차로 최장 연휴",
-   "views": 3,
-   "eng": 308,
-   "avg_sec": 103
+   "title": "나는 무슨 동물? — 성향으로 알아보는 내 동물 유형",
+   "views": 4,
+   "eng": 135,
+   "avg_sec": 34
   }
  ],
  "top_dwell": [
   {
-   "title": "기질·성격 유형 테스트 — 28문항으로 보는 나의 7가지 기질 (무료)",
-   "views": 3,
-   "eng": 398,
-   "avg_sec": 133
-  },
-  {
-   "title": "2027 공휴일 달력 · 연차 황금연휴 추천 — 최소 연차로 최장 연휴",
-   "views": 3,
-   "eng": 308,
-   "avg_sec": 103
-  },
-  {
    "title": "그리스 신화 인물 관계도·족보 — 신과 영웅 가계도 한눈에 | 다락방",
-   "views": 9,
-   "eng": 692,
-   "avg_sec": 77
+   "views": 8,
+   "eng": 579,
+   "avg_sec": 72
   },
   {
    "title": "나는 무슨 동물? — 성향으로 알아보는 내 동물 유형",
-   "views": 3,
-   "eng": 129,
-   "avg_sec": 43
+   "views": 4,
+   "eng": 135,
+   "avg_sec": 34
+  },
+  {
+   "title": "360 뷰어",
+   "views": 4,
+   "eng": 124,
+   "avg_sec": 31
   },
   {
    "title": "360 사진·영상 뷰어 — 인스타360 파일을 폰에서 360으로 보기",
-   "views": 6,
-   "eng": 66,
-   "avg_sec": 11
+   "views": 7,
+   "eng": 137,
+   "avg_sec": 20
+  },
+  {
+   "title": "계획대로 느긋하게 — 생활 계산기 · 심리테스트 · 미니게임",
+   "views": 22,
+   "eng": 169,
+   "avg_sec": 8
   }
  ],
- "updated": "2026-12-11 23:25"
+ "updated": "2026-12-12 00:26"
 }
