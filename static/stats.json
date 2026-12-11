@@ -1,13 +1,13 @@
 {
  "today": 0,
  "today_pv": 0,
- "total": 638,
- "total_visits": 1130,
+ "total": 639,
+ "total_visits": 1131,
  "yesterday": {
-  "users": 7,
-  "new": 4,
-  "pv": 20,
-  "sessions": 11
+  "users": 8,
+  "new": 5,
+  "pv": 21,
+  "sessions": 12
  },
  "top_views": [
   {
@@ -55,6 +55,12 @@
    "avg_sec": 34
   },
   {
+   "title": "계획대로 느긋하게 — 심리테스트 · 기질 16유형 · 신화 관계도",
+   "views": 3,
+   "eng": 103,
+   "avg_sec": 34
+  },
+  {
    "title": "360 뷰어",
    "views": 4,
    "eng": 124,
@@ -65,13 +71,7 @@
    "views": 7,
    "eng": 137,
    "avg_sec": 20
-  },
-  {
-   "title": "계획대로 느긋하게 — 생활 계산기 · 심리테스트 · 미니게임",
-   "views": 22,
-   "eng": 169,
-   "avg_sec": 8
   }
  ],
- "updated": "2026-12-12 00:26"
+ "updated": "2026-12-12 01:26"
 }
