@@ -51,6 +51,11 @@ html,body{margin:0;height:100%;background:#0b0c0e;color:var(--ink);font-family:-
 #ui.hidden .bar>*{pointer-events:none}
 .bar{transition:opacity .25s}
 </style>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-E8ECH6NV3Y"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());
+/* 설명 페이지 안의 미리보기(iframe, ?demo)는 방문으로 세지 않는다 */
+if(window.self===window.top){gtag('config','G-E8ECH6NV3Y');}else{window.gtag=function(){};}
+function pfEv(n,p){try{gtag('event',n,p||{});}catch(e){}}</script>
 </head>
 <body class="intro">
 <canvas id="gl"></canvas>
@@ -338,8 +343,8 @@ function demo(){
 
 // 입력
 $('pickBig').onclick=$('pick').onclick=function(){$('file').value='';$('file').click()};
-$('file').onchange=function(e){openFile(e.target.files[0])};
-$('demo').onclick=demo;
+$('file').onchange=function(e){var f=e.target.files[0];if(f)pfEv('viewer360_open_file',{file_kind:(f.type||'').split('/')[0]||'unknown'});openFile(f)};
+$('demo').onclick=function(){pfEv('viewer360_demo');demo()};
 $('hideUi').onclick=function(){$('ui').classList.add('hidden');toast('화면을 두 번 톡톡 치면 버튼이 다시 나와요')};
 var lastTap=0;
 cv.addEventListener('pointerup',function(){var n=Date.now();if(n-lastTap<300)$('ui').classList.toggle('hidden');lastTap=n});
