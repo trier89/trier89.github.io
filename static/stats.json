@@ -1,52 +1,52 @@
 {
- "today": 5,
- "today_pv": 6,
+ "today": 0,
+ "today_pv": 0,
  "total": 645,
  "total_visits": 1137,
  "yesterday": {
-  "users": 9,
+  "users": 5,
   "new": 6,
-  "pv": 22,
-  "sessions": 13
+  "pv": 6,
+  "sessions": 5
  },
  "top_views": [
   {
    "title": "계획대로 느긋하게 — 생활 계산기 · 심리테스트 · 미니게임",
-   "views": 22,
-   "eng": 169,
+   "views": 17,
+   "eng": 128,
    "avg_sec": 8
   },
   {
    "title": "360 사진·영상 뷰어 — 인스타360 파일을 폰에서 360으로 보기",
-   "views": 8,
-   "eng": 147,
-   "avg_sec": 18
+   "views": 9,
+   "eng": 157,
+   "avg_sec": 17
   },
   {
    "title": "그리스 신화 인물 관계도·족보 — 신과 영웅 가계도 한눈에 | 다락방",
-   "views": 8,
-   "eng": 579,
-   "avg_sec": 72
+   "views": 7,
+   "eng": 550,
+   "avg_sec": 79
+  },
+  {
+   "title": "계획대로 느긋하게 — 심리테스트 · 기질 16유형 · 신화 관계도",
+   "views": 6,
+   "eng": 109,
+   "avg_sec": 18
   },
   {
    "title": "360 뷰어",
    "views": 4,
-   "eng": 124,
-   "avg_sec": 31
-  },
-  {
-   "title": "나는 무슨 동물? — 성향으로 알아보는 내 동물 유형",
-   "views": 4,
-   "eng": 135,
-   "avg_sec": 34
+   "eng": 128,
+   "avg_sec": 32
   }
  ],
  "top_dwell": [
   {
    "title": "그리스 신화 인물 관계도·족보 — 신과 영웅 가계도 한눈에 | 다락방",
-   "views": 8,
-   "eng": 579,
-   "avg_sec": 72
+   "views": 7,
+   "eng": 550,
+   "avg_sec": 79
   },
   {
    "title": "나는 무슨 동물? — 성향으로 알아보는 내 동물 유형",
@@ -55,23 +55,23 @@
    "avg_sec": 34
   },
   {
-   "title": "계획대로 느긋하게 — 심리테스트 · 기질 16유형 · 신화 관계도",
-   "views": 3,
-   "eng": 103,
-   "avg_sec": 34
-  },
-  {
    "title": "360 뷰어",
    "views": 4,
-   "eng": 124,
-   "avg_sec": 31
+   "eng": 128,
+   "avg_sec": 32
+  },
+  {
+   "title": "계획대로 느긋하게 — 심리테스트 · 기질 16유형 · 신화 관계도",
+   "views": 6,
+   "eng": 109,
+   "avg_sec": 18
   },
   {
    "title": "360 사진·영상 뷰어 — 인스타360 파일을 폰에서 360으로 보기",
-   "views": 8,
-   "eng": 147,
-   "avg_sec": 18
+   "views": 9,
+   "eng": 157,
+   "avg_sec": 17
   }
  ],
- "updated": "2026-12-12 23:28"
+ "updated": "2026-12-13 00:28"
 }
