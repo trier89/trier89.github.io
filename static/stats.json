@@ -1,38 +1,38 @@
 {
- "today": 7,
- "today_pv": 7,
+ "today": 0,
+ "today_pv": 0,
  "total": 655,
  "total_visits": 1147,
  "yesterday": {
-  "users": 8,
-  "new": 9,
-  "pv": 9,
-  "sessions": 8
+  "users": 7,
+  "new": 7,
+  "pv": 7,
+  "sessions": 7
  },
  "top_views": [
   {
    "title": "계획대로 느긋하게 — 생활 계산기 · 심리테스트 · 미니게임",
-   "views": 17,
-   "eng": 128,
+   "views": 15,
+   "eng": 113,
    "avg_sec": 8
+  },
+  {
+   "title": "계획대로 느긋하게 — 심리테스트 · 기질 16유형 · 신화 관계도",
+   "views": 13,
+   "eng": 184,
+   "avg_sec": 14
   },
   {
    "title": "360 사진·영상 뷰어 — 인스타360 파일을 폰에서 360으로 보기",
    "views": 10,
-   "eng": 197,
-   "avg_sec": 20
+   "eng": 230,
+   "avg_sec": 23
   },
   {
    "title": "그리스 신화 인물 관계도·족보 — 신과 영웅 가계도 한눈에 | 다락방",
    "views": 8,
    "eng": 673,
    "avg_sec": 84
-  },
-  {
-   "title": "계획대로 느긋하게 — 심리테스트 · 기질 16유형 · 신화 관계도",
-   "views": 7,
-   "eng": 119,
-   "avg_sec": 17
   },
   {
    "title": "360 뷰어",
@@ -63,15 +63,15 @@
   {
    "title": "360 사진·영상 뷰어 — 인스타360 파일을 폰에서 360으로 보기",
    "views": 10,
-   "eng": 197,
-   "avg_sec": 20
+   "eng": 230,
+   "avg_sec": 23
   },
   {
    "title": "계획대로 느긋하게 — 심리테스트 · 기질 16유형 · 신화 관계도",
-   "views": 7,
-   "eng": 119,
-   "avg_sec": 17
+   "views": 13,
+   "eng": 184,
+   "avg_sec": 14
   }
  ],
- "updated": "2026-12-13 23:31"
+ "updated": "2026-12-14 00:31"
 }
