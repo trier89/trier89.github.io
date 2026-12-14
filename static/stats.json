@@ -1,13 +1,13 @@
 {
  "today": 0,
  "today_pv": 0,
- "total": 665,
- "total_visits": 1161,
+ "total": 666,
+ "total_visits": 1162,
  "yesterday": {
-  "users": 9,
-  "new": 8,
-  "pv": 24,
-  "sessions": 12
+  "users": 10,
+  "new": 9,
+  "pv": 25,
+  "sessions": 13
  },
  "top_views": [
   {
@@ -50,9 +50,9 @@
   },
   {
    "title": "전생 테스트 — 나의 전생은 어떤 사람이었을까?",
-   "views": 5,
+   "views": 6,
    "eng": 533,
-   "avg_sec": 107
+   "avg_sec": 89
   },
   {
    "title": "공학용 계산기 — 3D 그래프·함수 그래프",
@@ -73,5 +73,5 @@
    "avg_sec": 23
   }
  ],
- "updated": "2026-12-15 01:34"
+ "updated": "2026-12-15 02:34"
 }
