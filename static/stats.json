@@ -1,13 +1,13 @@
 {
  "today": 0,
  "today_pv": 0,
- "total": 663,
- "total_visits": 1158,
+ "total": 665,
+ "total_visits": 1161,
  "yesterday": {
-  "users": 7,
-  "new": 6,
-  "pv": 14,
-  "sessions": 9
+  "users": 9,
+  "new": 8,
+  "pv": 24,
+  "sessions": 12
  },
  "top_views": [
   {
@@ -49,6 +49,12 @@
    "avg_sec": 116
   },
   {
+   "title": "전생 테스트 — 나의 전생은 어떤 사람이었을까?",
+   "views": 5,
+   "eng": 533,
+   "avg_sec": 107
+  },
+  {
    "title": "공학용 계산기 — 3D 그래프·함수 그래프",
    "views": 3,
    "eng": 93,
@@ -65,13 +71,7 @@
    "views": 10,
    "eng": 230,
    "avg_sec": 23
-  },
-  {
-   "title": "나는 무슨 동물? — 성향으로 알아보는 내 동물 유형",
-   "views": 7,
-   "eng": 137,
-   "avg_sec": 20
   }
  ],
- "updated": "2026-12-15 00:34"
+ "updated": "2026-12-15 01:34"
 }
