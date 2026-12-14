@@ -1,20 +1,20 @@
 {
  "today": 0,
  "today_pv": 0,
- "total": 666,
- "total_visits": 1162,
+ "total": 667,
+ "total_visits": 1163,
  "yesterday": {
-  "users": 10,
-  "new": 9,
-  "pv": 43,
-  "sessions": 13
+  "users": 11,
+  "new": 10,
+  "pv": 44,
+  "sessions": 14
  },
  "top_views": [
   {
    "title": "계획대로 느긋하게 — 심리테스트 · 기질 16유형 · 신화 관계도",
-   "views": 19,
-   "eng": 219,
-   "avg_sec": 12
+   "views": 20,
+   "eng": 227,
+   "avg_sec": 11
   },
   {
    "title": "전생 테스트 — 나의 전생은 어떤 사람이었을까?",
@@ -73,5 +73,5 @@
    "avg_sec": 31
   }
  ],
- "updated": "2026-12-15 03:34"
+ "updated": "2026-12-15 04:35"
 }
