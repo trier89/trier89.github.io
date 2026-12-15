@@ -1,52 +1,52 @@
 {
- "today": 7,
- "today_pv": 8,
+ "today": 0,
+ "today_pv": 0,
  "total": 674,
- "total_visits": 1171,
+ "total_visits": 1172,
  "yesterday": {
-  "users": 11,
-  "new": 10,
-  "pv": 44,
-  "sessions": 14
+  "users": 7,
+  "new": 7,
+  "pv": 16,
+  "sessions": 9
  },
  "top_views": [
   {
    "title": "계획대로 느긋하게 — 심리테스트 · 기질 16유형 · 신화 관계도",
-   "views": 20,
-   "eng": 227,
+   "views": 23,
+   "eng": 245,
    "avg_sec": 11
   },
   {
    "title": "전생 테스트 — 나의 전생은 어떤 사람이었을까?",
-   "views": 14,
+   "views": 15,
    "eng": 923,
-   "avg_sec": 66
+   "avg_sec": 62
   },
   {
-   "title": "계획대로 느긋하게 — 생활 계산기 · 심리테스트 · 미니게임",
-   "views": 11,
-   "eng": 85,
-   "avg_sec": 8
+   "title": "나와 닮은 올림포스 12신은? — 신화로 보는 나의 신성(神性)",
+   "views": 13,
+   "eng": 680,
+   "avg_sec": 52
   },
   {
    "title": "그리스 신화 인물 관계도·족보 — 신과 영웅 가계도 한눈에 | 다락방",
-   "views": 11,
-   "eng": 1164,
-   "avg_sec": 106
+   "views": 9,
+   "eng": 839,
+   "avg_sec": 93
   },
   {
    "title": "360 사진·영상 뷰어 — 인스타360 파일을 폰에서 360으로 보기",
-   "views": 10,
-   "eng": 230,
-   "avg_sec": 23
+   "views": 8,
+   "eng": 203,
+   "avg_sec": 25
   }
  ],
  "top_dwell": [
   {
    "title": "그리스 신화 인물 관계도·족보 — 신과 영웅 가계도 한눈에 | 다락방",
-   "views": 11,
-   "eng": 1164,
-   "avg_sec": 106
+   "views": 9,
+   "eng": 839,
+   "avg_sec": 93
   },
   {
    "title": "사람 그림 심리테스트 — 내가 그린 사람이 말해주는 자아상 (DAP 인물화)",
@@ -55,23 +55,23 @@
    "avg_sec": 81
   },
   {
-   "title": "나와 닮은 올림포스 12신은? — 신화로 보는 나의 신성(神性)",
-   "views": 7,
-   "eng": 559,
-   "avg_sec": 80
-  },
-  {
    "title": "전생 테스트 — 나의 전생은 어떤 사람이었을까?",
-   "views": 14,
+   "views": 15,
    "eng": 923,
-   "avg_sec": 66
+   "avg_sec": 62
   },
   {
-   "title": "공학용 계산기 — 3D 그래프·함수 그래프",
-   "views": 3,
-   "eng": 93,
-   "avg_sec": 31
+   "title": "나와 닮은 올림포스 12신은? — 신화로 보는 나의 신성(神性)",
+   "views": 13,
+   "eng": 680,
+   "avg_sec": 52
+  },
+  {
+   "title": "심리테스트",
+   "views": 5,
+   "eng": 171,
+   "avg_sec": 34
   }
  ],
- "updated": "2026-12-15 23:37"
+ "updated": "2026-12-16 00:37"
 }
