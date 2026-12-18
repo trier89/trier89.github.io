@@ -1,13 +1,13 @@
 {
  "today": 0,
  "today_pv": 0,
- "total": 695,
- "total_visits": 1197,
+ "total": 696,
+ "total_visits": 1198,
  "yesterday": {
-  "users": 7,
-  "new": 7,
-  "pv": 7,
-  "sessions": 8
+  "users": 8,
+  "new": 8,
+  "pv": 8,
+  "sessions": 9
  },
  "top_views": [
   {
@@ -61,17 +61,17 @@
    "avg_sec": 62
   },
   {
+   "title": "기질·성격 유형 테스트 — 28문항으로 보는 나의 7가지 기질 (무료)",
+   "views": 3,
+   "eng": 162,
+   "avg_sec": 54
+  },
+  {
    "title": "나와 닮은 올림포스 12신은? — 신화로 보는 나의 신성(神性)",
    "views": 13,
    "eng": 680,
    "avg_sec": 52
-  },
-  {
-   "title": "심리테스트",
-   "views": 5,
-   "eng": 169,
-   "avg_sec": 34
   }
  ],
- "updated": "2026-12-19 00:45"
+ "updated": "2026-12-19 01:45"
 }
