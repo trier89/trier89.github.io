@@ -1,20 +1,20 @@
 {
- "today": 7,
- "today_pv": 7,
+ "today": 0,
+ "today_pv": 0,
  "total": 695,
  "total_visits": 1197,
  "yesterday": {
-  "users": 8,
+  "users": 7,
   "new": 7,
-  "pv": 18,
-  "sessions": 9
+  "pv": 7,
+  "sessions": 8
  },
  "top_views": [
   {
    "title": "계획대로 느긋하게 — 심리테스트 · 기질 16유형 · 신화 관계도",
-   "views": 28,
-   "eng": 281,
-   "avg_sec": 10
+   "views": 31,
+   "eng": 222,
+   "avg_sec": 7
   },
   {
    "title": "전생 테스트 — 나의 전생은 어떤 사람이었을까?",
@@ -29,16 +29,16 @@
    "avg_sec": 52
   },
   {
-   "title": "360 사진·영상 뷰어 — 인스타360 파일을 폰에서 360으로 보기",
-   "views": 8,
-   "eng": 177,
-   "avg_sec": 22
-  },
-  {
    "title": "그리스 신화 인물 관계도·족보 — 신과 영웅 가계도 한눈에 | 다락방",
    "views": 7,
    "eng": 629,
    "avg_sec": 90
+  },
+  {
+   "title": "360 사진·영상 뷰어 — 인스타360 파일을 폰에서 360으로 보기",
+   "views": 5,
+   "eng": 91,
+   "avg_sec": 18
   }
  ],
  "top_dwell": [
@@ -67,11 +67,11 @@
    "avg_sec": 52
   },
   {
-   "title": "공학용 계산기 — 3D 그래프·함수 그래프",
-   "views": 3,
-   "eng": 93,
-   "avg_sec": 31
+   "title": "심리테스트",
+   "views": 5,
+   "eng": 169,
+   "avg_sec": 34
   }
  ],
- "updated": "2026-12-18 23:45"
+ "updated": "2026-12-19 00:45"
 }
