@@ -1,18 +1,18 @@
 {
- "today": 0,
- "today_pv": 0,
- "total": 716,
- "total_visits": 1221,
+ "today": 1,
+ "today_pv": 18,
+ "total": 718,
+ "total_visits": 1224,
  "yesterday": {
-  "users": 6,
-  "new": 6,
-  "pv": 6,
-  "sessions": 6
+  "users": 8,
+  "new": 8,
+  "pv": 8,
+  "sessions": 8
  },
  "top_views": [
   {
    "title": "계획대로 느긋하게 — 심리테스트 · 기질 16유형 · 신화 관계도",
-   "views": 24,
+   "views": 25,
    "eng": 176,
    "avg_sec": 7
   },
@@ -24,9 +24,9 @@
   },
   {
    "title": "나는 무슨 동물? — 성향으로 알아보는 내 동물 유형",
-   "views": 6,
-   "eng": 670,
-   "avg_sec": 112
+   "views": 7,
+   "eng": 719,
+   "avg_sec": 103
   },
   {
    "title": "나와 닮은 올림포스 12신은? — 신화로 보는 나의 신성(神性)",
@@ -44,9 +44,9 @@
  "top_dwell": [
   {
    "title": "나는 무슨 동물? — 성향으로 알아보는 내 동물 유형",
-   "views": 6,
-   "eng": 670,
-   "avg_sec": 112
+   "views": 7,
+   "eng": 719,
+   "avg_sec": 103
   },
   {
    "title": "심리테스트",
@@ -73,5 +73,5 @@
    "avg_sec": 20
   }
  ],
- "updated": "2026-12-22 02:53"
+ "updated": "2026-12-22 03:54"
 }
