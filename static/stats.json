@@ -1,58 +1,52 @@
 {
- "today": 6,
- "today_pv": 23,
- "total": 723,
- "total_visits": 1229,
+ "today": 0,
+ "today_pv": 0,
+ "total": 724,
+ "total_visits": 1230,
  "yesterday": {
-  "users": 8,
-  "new": 8,
-  "pv": 8,
-  "sessions": 8
+  "users": 7,
+  "new": 6,
+  "pv": 24,
+  "sessions": 7
  },
  "top_views": [
   {
    "title": "계획대로 느긋하게 — 심리테스트 · 기질 16유형 · 신화 관계도",
-   "views": 25,
-   "eng": 176,
+   "views": 26,
+   "eng": 178,
    "avg_sec": 7
   },
   {
    "title": "그리스 신화 인물 관계도·족보 — 신과 영웅 가계도 한눈에 | 다락방",
    "views": 8,
-   "eng": 144,
-   "avg_sec": 18
+   "eng": 204,
+   "avg_sec": 26
   },
   {
    "title": "나는 무슨 동물? — 성향으로 알아보는 내 동물 유형",
-   "views": 7,
-   "eng": 719,
-   "avg_sec": 103
+   "views": 8,
+   "eng": 721,
+   "avg_sec": 90
   },
   {
-   "title": "나와 닮은 올림포스 12신은? — 신화로 보는 나의 신성(神性)",
+   "title": "게임방 — 에디슨의 놀이터 | 계획대로 느긋하게",
    "views": 6,
-   "eng": 121,
-   "avg_sec": 20
+   "eng": 23,
+   "avg_sec": 4
   },
   {
-   "title": "기질·성격 유형 테스트 — 28문항으로 보는 나의 7가지 기질 (무료)",
-   "views": 4,
-   "eng": 162,
-   "avg_sec": 40
+   "title": "도구방",
+   "views": 5,
+   "eng": 6,
+   "avg_sec": 1
   }
  ],
  "top_dwell": [
   {
    "title": "나는 무슨 동물? — 성향으로 알아보는 내 동물 유형",
-   "views": 7,
-   "eng": 719,
-   "avg_sec": 103
-  },
-  {
-   "title": "심리테스트",
-   "views": 3,
-   "eng": 133,
-   "avg_sec": 44
+   "views": 8,
+   "eng": 721,
+   "avg_sec": 90
   },
   {
    "title": "기질·성격 유형 테스트 — 28문항으로 보는 나의 7가지 기질 (무료)",
@@ -61,17 +55,23 @@
    "avg_sec": 40
   },
   {
-   "title": "집 그림 심리테스트 — 내가 그린 집이 말해주는 진짜 속마음 (HTP)",
+   "title": "리듬 게임 (저작권 프리 클래식 명곡) — 에디슨의 놀이터 | 계획대로 느긋하게",
    "views": 3,
-   "eng": 76,
-   "avg_sec": 25
+   "eng": 90,
+   "avg_sec": 30
   },
   {
-   "title": "나와 닮은 올림포스 12신은? — 신화로 보는 나의 신성(神性)",
-   "views": 6,
-   "eng": 121,
-   "avg_sec": 20
+   "title": "그리스 신화 인물 관계도·족보 — 신과 영웅 가계도 한눈에 | 다락방",
+   "views": 8,
+   "eng": 204,
+   "avg_sec": 26
+  },
+  {
+   "title": "무료 로또 번호 생성기 — 확률 기반 추천 5게임",
+   "views": 3,
+   "eng": 29,
+   "avg_sec": 10
   }
  ],
- "updated": "2026-12-22 23:56"
+ "updated": "2026-12-23 00:56"
 }
