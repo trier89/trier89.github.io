@@ -1,13 +1,13 @@
 {
  "today": 0,
  "today_pv": 0,
- "total": 724,
- "total_visits": 1230,
+ "total": 726,
+ "total_visits": 1232,
  "yesterday": {
-  "users": 7,
-  "new": 6,
-  "pv": 24,
-  "sessions": 7
+  "users": 9,
+  "new": 8,
+  "pv": 26,
+  "sessions": 9
  },
  "top_views": [
   {
@@ -18,9 +18,9 @@
   },
   {
    "title": "그리스 신화 인물 관계도·족보 — 신과 영웅 가계도 한눈에 | 다락방",
-   "views": 8,
-   "eng": 204,
-   "avg_sec": 26
+   "views": 9,
+   "eng": 807,
+   "avg_sec": 90
   },
   {
    "title": "나는 무슨 동물? — 성향으로 알아보는 내 동물 유형",
@@ -43,6 +43,12 @@
  ],
  "top_dwell": [
   {
+   "title": "그리스 신화 인물 관계도·족보 — 신과 영웅 가계도 한눈에 | 다락방",
+   "views": 9,
+   "eng": 807,
+   "avg_sec": 90
+  },
+  {
    "title": "나는 무슨 동물? — 성향으로 알아보는 내 동물 유형",
    "views": 8,
    "eng": 721,
@@ -61,17 +67,11 @@
    "avg_sec": 30
   },
   {
-   "title": "그리스 신화 인물 관계도·족보 — 신과 영웅 가계도 한눈에 | 다락방",
-   "views": 8,
-   "eng": 204,
-   "avg_sec": 26
-  },
-  {
    "title": "무료 로또 번호 생성기 — 확률 기반 추천 5게임",
    "views": 3,
    "eng": 29,
    "avg_sec": 10
   }
  ],
- "updated": "2026-12-23 00:56"
+ "updated": "2026-12-23 01:56"
 }
