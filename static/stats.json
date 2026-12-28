@@ -1,26 +1,32 @@
 {
- "today": 14,
- "today_pv": 14,
- "total": 771,
- "total_visits": 1278,
+ "today": 0,
+ "today_pv": 0,
+ "total": 772,
+ "total_visits": 1279,
  "yesterday": {
-  "users": 6,
-  "new": 6,
-  "pv": 6,
-  "sessions": 6
+  "users": 15,
+  "new": 15,
+  "pv": 15,
+  "sessions": 15
  },
  "top_views": [
   {
    "title": "계획대로 느긋하게 — 심리테스트 · 기질 16유형 · 신화 관계도",
-   "views": 32,
-   "eng": 226,
+   "views": 36,
+   "eng": 264,
    "avg_sec": 7
   },
   {
    "title": "그리스 신화 인물 관계도·족보 — 신과 영웅 가계도 한눈에 | 다락방",
-   "views": 10,
-   "eng": 1221,
-   "avg_sec": 122
+   "views": 12,
+   "eng": 1147,
+   "avg_sec": 96
+  },
+  {
+   "title": "고양이 Catcha!",
+   "views": 4,
+   "eng": 0,
+   "avg_sec": 0
   },
   {
    "title": "기질·성격 유형 테스트 — 28문항으로 보는 나의 7가지 기질 (무료)",
@@ -33,12 +39,6 @@
    "views": 3,
    "eng": 7,
    "avg_sec": 2
-  },
-  {
-   "title": "게임방 — 에디슨의 놀이터 | 계획대로 느긋하게",
-   "views": 3,
-   "eng": 8,
-   "avg_sec": 3
   }
  ],
  "top_dwell": [
@@ -50,9 +50,9 @@
   },
   {
    "title": "그리스 신화 인물 관계도·족보 — 신과 영웅 가계도 한눈에 | 다락방",
-   "views": 10,
-   "eng": 1221,
-   "avg_sec": 122
+   "views": 12,
+   "eng": 1147,
+   "avg_sec": 96
   },
   {
    "title": "리듬 게임 (저작권 프리 클래식 명곡) — 에디슨의 놀이터 | 계획대로 느긋하게",
@@ -68,10 +68,10 @@
   },
   {
    "title": "계획대로 느긋하게 — 심리테스트 · 기질 16유형 · 신화 관계도",
-   "views": 32,
-   "eng": 226,
+   "views": 36,
+   "eng": 264,
    "avg_sec": 7
   }
  ],
- "updated": "2026-12-28 23:11"
+ "updated": "2026-12-29 00:11"
 }
