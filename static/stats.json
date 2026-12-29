@@ -1,26 +1,26 @@
 {
- "today": 8,
- "today_pv": 24,
+ "today": 0,
+ "today_pv": 0,
  "total": 782,
  "total_visits": 1289,
  "yesterday": {
-  "users": 17,
-  "new": 17,
-  "pv": 17,
-  "sessions": 17
+  "users": 8,
+  "new": 8,
+  "pv": 24,
+  "sessions": 8
  },
  "top_views": [
   {
    "title": "계획대로 느긋하게 — 심리테스트 · 기질 16유형 · 신화 관계도",
-   "views": 37,
-   "eng": 272,
+   "views": 43,
+   "eng": 322,
    "avg_sec": 7
   },
   {
    "title": "그리스 신화 인물 관계도·족보 — 신과 영웅 가계도 한눈에 | 다락방",
-   "views": 12,
-   "eng": 1147,
-   "avg_sec": 96
+   "views": 13,
+   "eng": 493,
+   "avg_sec": 38
   },
   {
    "title": "기질·성격 유형 테스트 — 28문항으로 보는 나의 7가지 기질 (무료)",
@@ -35,10 +35,10 @@
    "avg_sec": 0
   },
   {
-   "title": "검색",
-   "views": 3,
-   "eng": 7,
-   "avg_sec": 2
+   "title": "다락방 컴퍼니 — AI 직원들이 일하는 가상 회사 | 다락방",
+   "views": 4,
+   "eng": 45,
+   "avg_sec": 11
   }
  ],
  "top_dwell": [
@@ -50,28 +50,28 @@
   },
   {
    "title": "그리스 신화 인물 관계도·족보 — 신과 영웅 가계도 한눈에 | 다락방",
-   "views": 12,
-   "eng": 1147,
-   "avg_sec": 96
+   "views": 13,
+   "eng": 493,
+   "avg_sec": 38
   },
   {
-   "title": "리듬 게임 (저작권 프리 클래식 명곡) — 에디슨의 놀이터 | 계획대로 느긋하게",
+   "title": "도구방",
    "views": 3,
-   "eng": 90,
-   "avg_sec": 30
-  },
-  {
-   "title": "심리테스트",
-   "views": 3,
-   "eng": 49,
+   "eng": 47,
    "avg_sec": 16
   },
   {
+   "title": "다락방 컴퍼니 — AI 직원들이 일하는 가상 회사 | 다락방",
+   "views": 4,
+   "eng": 45,
+   "avg_sec": 11
+  },
+  {
    "title": "계획대로 느긋하게 — 심리테스트 · 기질 16유형 · 신화 관계도",
-   "views": 37,
-   "eng": 272,
+   "views": 43,
+   "eng": 322,
    "avg_sec": 7
   }
  ],
- "updated": "2026-12-29 23:16"
+ "updated": "2026-12-30 00:16"
 }
