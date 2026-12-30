@@ -1,32 +1,32 @@
 {
- "today": 10,
- "today_pv": 17,
+ "today": 0,
+ "today_pv": 0,
  "total": 793,
  "total_visits": 1300,
  "yesterday": {
-  "users": 9,
-  "new": 9,
-  "pv": 25,
-  "sessions": 9
+  "users": 10,
+  "new": 11,
+  "pv": 17,
+  "sessions": 10
  },
  "top_views": [
   {
    "title": "계획대로 느긋하게 — 심리테스트 · 기질 16유형 · 신화 관계도",
-   "views": 44,
-   "eng": 329,
-   "avg_sec": 7
+   "views": 53,
+   "eng": 470,
+   "avg_sec": 9
   },
   {
    "title": "그리스 신화 인물 관계도·족보 — 신과 영웅 가계도 한눈에 | 다락방",
-   "views": 13,
-   "eng": 493,
-   "avg_sec": 38
+   "views": 11,
+   "eng": 321,
+   "avg_sec": 29
   },
   {
    "title": "기질·성격 유형 테스트 — 28문항으로 보는 나의 7가지 기질 (무료)",
-   "views": 5,
-   "eng": 717,
-   "avg_sec": 143
+   "views": 7,
+   "eng": 959,
+   "avg_sec": 137
   },
   {
    "title": "고양이 Catcha!",
@@ -44,15 +44,15 @@
  "top_dwell": [
   {
    "title": "기질·성격 유형 테스트 — 28문항으로 보는 나의 7가지 기질 (무료)",
-   "views": 5,
-   "eng": 717,
-   "avg_sec": 143
+   "views": 7,
+   "eng": 959,
+   "avg_sec": 137
   },
   {
    "title": "그리스 신화 인물 관계도·족보 — 신과 영웅 가계도 한눈에 | 다락방",
-   "views": 13,
-   "eng": 493,
-   "avg_sec": 38
+   "views": 11,
+   "eng": 321,
+   "avg_sec": 29
   },
   {
    "title": "도구방",
@@ -68,10 +68,10 @@
   },
   {
    "title": "계획대로 느긋하게 — 심리테스트 · 기질 16유형 · 신화 관계도",
-   "views": 44,
-   "eng": 329,
-   "avg_sec": 7
+   "views": 53,
+   "eng": 470,
+   "avg_sec": 9
   }
  ],
- "updated": "2026-12-30 23:22"
+ "updated": "2026-12-31 00:23"
 }
