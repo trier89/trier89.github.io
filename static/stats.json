@@ -1,32 +1,26 @@
 {
- "today": 7,
- "today_pv": 7,
+ "today": 0,
+ "today_pv": 0,
  "total": 801,
  "total_visits": 1309,
  "yesterday": {
-  "users": 11,
-  "new": 12,
-  "pv": 18,
-  "sessions": 11
+  "users": 7,
+  "new": 7,
+  "pv": 7,
+  "sessions": 7
  },
  "top_views": [
   {
    "title": "계획대로 느긋하게 — 심리테스트 · 기질 16유형 · 신화 관계도",
-   "views": 54,
-   "eng": 484,
+   "views": 56,
+   "eng": 485,
    "avg_sec": 9
   },
   {
    "title": "그리스 신화 인물 관계도·족보 — 신과 영웅 가계도 한눈에 | 다락방",
-   "views": 11,
-   "eng": 321,
-   "avg_sec": 29
-  },
-  {
-   "title": "기질·성격 유형 테스트 — 28문항으로 보는 나의 7가지 기질 (무료)",
-   "views": 7,
-   "eng": 959,
-   "avg_sec": 137
+   "views": 8,
+   "eng": 51,
+   "avg_sec": 6
   },
   {
    "title": "고양이 Catcha!",
@@ -35,24 +29,24 @@
    "avg_sec": 0
   },
   {
-   "title": "다락방 컴퍼니 — AI 직원들이 일하는 가상 회사 | 다락방",
+   "title": "기질·성격 유형 테스트 — 28문항으로 보는 나의 7가지 기질 (무료)",
    "views": 4,
-   "eng": 45,
-   "avg_sec": 11
+   "eng": 258,
+   "avg_sec": 64
+  },
+  {
+   "title": "도구방",
+   "views": 3,
+   "eng": 47,
+   "avg_sec": 16
   }
  ],
  "top_dwell": [
   {
    "title": "기질·성격 유형 테스트 — 28문항으로 보는 나의 7가지 기질 (무료)",
-   "views": 7,
-   "eng": 959,
-   "avg_sec": 137
-  },
-  {
-   "title": "그리스 신화 인물 관계도·족보 — 신과 영웅 가계도 한눈에 | 다락방",
-   "views": 11,
-   "eng": 321,
-   "avg_sec": 29
+   "views": 4,
+   "eng": 258,
+   "avg_sec": 64
   },
   {
    "title": "도구방",
@@ -61,17 +55,23 @@
    "avg_sec": 16
   },
   {
-   "title": "다락방 컴퍼니 — AI 직원들이 일하는 가상 회사 | 다락방",
-   "views": 4,
-   "eng": 45,
-   "avg_sec": 11
+   "title": "계획대로 느긋하게 — 심리테스트 · 기질 16유형 · 신화 관계도",
+   "views": 56,
+   "eng": 485,
+   "avg_sec": 9
   },
   {
-   "title": "계획대로 느긋하게 — 심리테스트 · 기질 16유형 · 신화 관계도",
-   "views": 54,
-   "eng": 484,
-   "avg_sec": 9
+   "title": "그리스 신화 인물 관계도·족보 — 신과 영웅 가계도 한눈에 | 다락방",
+   "views": 8,
+   "eng": 51,
+   "avg_sec": 6
+  },
+  {
+   "title": "고양이 Catcha!",
+   "views": 4,
+   "eng": 0,
+   "avg_sec": 0
   }
  ],
- "updated": "2026-12-31 23:30"
+ "updated": "2027-01-01 00:30"
 }
