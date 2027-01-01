@@ -1,19 +1,19 @@
 {
- "today": 7,
- "today_pv": 7,
- "total": 810,
- "total_visits": 1317,
+ "today": 0,
+ "today_pv": 0,
+ "total": 811,
+ "total_visits": 1318,
  "yesterday": {
-  "users": 9,
-  "new": 9,
-  "pv": 9,
-  "sessions": 9
+  "users": 8,
+  "new": 8,
+  "pv": 8,
+  "sessions": 8
  },
  "top_views": [
   {
    "title": "계획대로 느긋하게 — 심리테스트 · 기질 16유형 · 신화 관계도",
    "views": 58,
-   "eng": 500,
+   "eng": 504,
    "avg_sec": 9
   },
   {
@@ -21,12 +21,6 @@
    "views": 8,
    "eng": 51,
    "avg_sec": 6
-  },
-  {
-   "title": "고양이 Catcha!",
-   "views": 4,
-   "eng": 0,
-   "avg_sec": 0
   },
   {
    "title": "기질·성격 유형 테스트 — 28문항으로 보는 나의 7가지 기질 (무료)",
@@ -39,6 +33,12 @@
    "views": 3,
    "eng": 47,
    "avg_sec": 16
+  },
+  {
+   "title": "고양이 Catcha!",
+   "views": 2,
+   "eng": 0,
+   "avg_sec": 0
   }
  ],
  "top_dwell": [
@@ -57,7 +57,7 @@
   {
    "title": "계획대로 느긋하게 — 심리테스트 · 기질 16유형 · 신화 관계도",
    "views": 58,
-   "eng": 500,
+   "eng": 504,
    "avg_sec": 9
   },
   {
@@ -65,13 +65,7 @@
    "views": 8,
    "eng": 51,
    "avg_sec": 6
-  },
-  {
-   "title": "고양이 Catcha!",
-   "views": 4,
-   "eng": 0,
-   "avg_sec": 0
   }
  ],
- "updated": "2027-01-01 23:36"
+ "updated": "2027-01-02 00:36"
 }
